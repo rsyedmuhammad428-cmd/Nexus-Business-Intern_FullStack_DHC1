@@ -1,0 +1,9 @@
+{
+    "rewrites": [
+      {
+        "source": "/((?!api/|assets/|favicon.ico|public/).*)",
+        "destination": "/"
+      }
+    ]
+  }
+  
